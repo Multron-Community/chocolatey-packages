@@ -1,22 +1,24 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
   <metadata>
     <id>multron-download-manager</id>
-    <version>0.0.11</version>
+    <version>1.0.9</version>
     <title>Multron Download Manager</title>
-    <authors>İbrahim Emir Akman, Winball501</authors>
+    <authors>Ibrahim Emir Akman, Winball501</authors>
     <owners>Multron-Community</owners>
     <projectUrl>https://github.com/Multron-Community/Multron-Download-Manager</projectUrl>
     <projectSourceUrl>https://github.com/Multron-Community/Multron-Download-Manager</projectSourceUrl>
+    <packageSourceUrl>https://github.com/Multron-Community/chocolatey-packages</packageSourceUrl>
     <bugTrackerUrl>https://github.com/Multron-Community/Multron-Download-Manager/issues</bugTrackerUrl>
     <licenseUrl>https://github.com/Multron-Community/Multron-Download-Manager/blob/main/LICENSE</licenseUrl>
     <requireLicenseAcceptance>false</requireLicenseAcceptance>
-    <tags>download-manager downloader yt-dlp bittorrent torrent aria2 rust tauri</tags>
+    <copyright>Copyright (c) 2026 Ibrahim Emir Akman, Winball501</copyright>
+    <tags>download-manager downloader yt-dlp bittorrent aria2 rust tauri</tags>
     <summary>Fast, cross-platform multi-connection download manager with yt-dlp and BitTorrent support</summary>
     <description>
 Multron Download Manager is a fast, cross-platform multi-connection download manager built with Rust, Tauri v2, and Svelte 5, featuring segmented HTTP/HTTPS downloads, integrated yt-dlp support, and BitTorrent capabilities.
     </description>
-    <releaseNotes>https://github.com/Multron-Community/Multron-Download-Manager/releases/tag/v1.0.5</releaseNotes>
+    <releaseNotes>https://github.com/Multron-Community/Multron-Download-Manager/releases/tag/v1.0.9</releaseNotes>
     <iconUrl>https://cdn.jsdelivr.net/gh/Multron-Community/chocolatey-packages@main/multron-download-manager/256x256.png</iconUrl>
   </metadata>
   <files>
