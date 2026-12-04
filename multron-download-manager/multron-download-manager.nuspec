@@ -2,7 +2,7 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
   <metadata>
     <id>multron-download-manager</id>
-    <version>1.0.9</version>
+    <version>0.0.11</version>
     <title>Multron Download Manager</title>
     <authors>Ibrahim Emir Akman, Winball501</authors>
     <owners>Multron-Community</owners>
