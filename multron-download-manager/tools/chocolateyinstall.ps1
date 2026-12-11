@@ -2,8 +2,8 @@ $ErrorActionPreference = 'Stop'
 
 $packageName  = 'multron-download-manager'
 $installerType = 'exe'
-$url64        = 'https://github.com/Multron-Community/Multron-Download-Manager/releases/download/v1.1.3/Multron-Download-Manager-1.1.3-x64-Setup.exe'
-$checksum64   = '7c784f6ac19a74cbf9ea1d0d0e88ea540ed26b0d9bcfbf10e78514dfbe21b162'
+$url64        = 'https://github.com/Multron-Community/Multron-Download-Manager/releases/download/v1.1.5/Multron-Download-Manager-1.1.5-x64-Setup.exe'
+$checksum64   = '5aeeb7b87b8a00dd73cec678fa99bb0c3656b2609facefba586a5d0294e35b31'
 $checksumType64 = 'sha256'
 $silentArgs   = '/VERYSILENT /SUPPRESSMSGBOXES /NORESTART /SP-'
 $validExitCodes = @(0)
